@@ -74,7 +74,12 @@ me=$(curl -s "$BASE/api/sim/me"); need "$me" '"cash":1000000' "新帳戶應該�
 need "$me" '"session":"' "帳戶要回傳交易時段"
 q=$(curl -s "$BASE/api/sim/quote?code=0050"); need "$q" '"price"' "查不到 0050 報價"
 need "$q" '"order_upper"' "報價要有可委託的漲停價"
-need "$q" '"day":"20' "報價要帶即時盤面的資料日"
+# 開盤前即時盤面還沒資料，報價改用前一天收盤（stale:true、day:null），這時改檢查收盤日期
+if echo "$q" | grep -q '"stale":true'; then
+  need "$q" '"date":"20' "收盤報價要帶資料日期"
+else
+  need "$q" '"day":"20' "報價要帶即時盤面的資料日"
+fi
 sr=$(curl -s "$BASE/api/sim/search?q=%E5%85%83%E5%A4%A7")
 if echo "$sr" | grep -q '"market":"上市"'; then
   need "$sr" '"0050"' "用名稱「元大」應該搜得到 0050"
