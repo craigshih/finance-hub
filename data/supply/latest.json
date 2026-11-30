@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:12+08:00",
+ "generated_at": "2026-11-30T20:50+08:00",
  "flows_date": "2026-11-30",
  "leaders": [
   {
@@ -612,7 +612,7 @@
    ],
    "flows": {
     "foreign_lots": -54251,
-    "trust_lots": 9039,
+    "trust_lots": 9090,
     "buy_days": 1
    },
    "links": {
@@ -721,7 +721,7 @@
    ],
    "flows": {
     "foreign_lots": -106841,
-    "trust_lots": 68533,
+    "trust_lots": 68412,
     "buy_days": 2
    },
    "links": {},
@@ -1093,7 +1093,7 @@
    ],
    "flows": {
     "foreign_lots": -745,
-    "trust_lots": 573,
+    "trust_lots": 595,
     "buy_days": 2
    },
    "links": {
@@ -2443,7 +2443,7 @@
    ],
    "flows": {
     "foreign_lots": -212,
-    "trust_lots": 404,
+    "trust_lots": 337,
     "buy_days": 2
    },
    "links": {},
@@ -2775,7 +2775,7 @@
    ],
    "flows": {
     "foreign_lots": -6069,
-    "trust_lots": 4637,
+    "trust_lots": 4707,
     "buy_days": 1
    },
    "links": {
@@ -3429,8 +3429,8 @@
     7605.0
    ],
    "flows": {
-    "foreign_lots": -1004,
-    "trust_lots": 475,
+    "foreign_lots": -1009,
+    "trust_lots": 498,
     "buy_days": 0
    },
    "links": {
@@ -3597,7 +3597,7 @@
    ],
    "flows": {
     "foreign_lots": -3400,
-    "trust_lots": 1944,
+    "trust_lots": 1941,
     "buy_days": 1
    },
    "links": {
@@ -3646,7 +3646,7 @@
    ],
    "flows": {
     "foreign_lots": -2798,
-    "trust_lots": 2406,
+    "trust_lots": 2560,
     "buy_days": 3
    },
    "links": {
