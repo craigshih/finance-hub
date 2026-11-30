@@ -94,8 +94,9 @@ async function quoteOf(code, quotes) {
   const q = (await priceMap([code], quotes))[code];
   if (!q) throw new PublicError(`找不到 ${code} 的報價（目前支援上市、上櫃股票與 ETF）`, 404);
   // 收盤後下的單是明天的預約單：漲跌停改用今天收盤價推算的明日區間
+  // 即時盤面讀不到（stale）時收盤檔沒有漲跌停欄位，一樣用收盤價推算，不然委託價檢查會被整個略過
   const s = session(Date.now(), q.day);
-  const band = !s.open && q.price ? limitBand(q.price, code) : { upper: q.upper, lower: q.lower };
+  const band = (!s.open || q.stale) && q.price ? limitBand(q.price, code) : { upper: q.upper, lower: q.lower };
   return { ...q, order_day: orderSession(Date.now(), q.day).day, order_upper: band.upper, order_lower: band.lower };
 }
 

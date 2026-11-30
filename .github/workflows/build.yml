@@ -326,18 +326,26 @@ jobs:
           LINE_CHANNEL_SECRET: ${{ secrets.LINE_CHANNEL_SECRET }}
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
         run: |
+          # Cloudflare API 偶爾回 500（code 10500）或壞掉的回應，等一下重試就好；連 3 次都失敗才算真的錯
+          put() {
+            for i in 1 2 3; do
+              printf '%s' "${!1}" | wrangler pages secret put "$1" --project-name craig-finance && return 0
+              echo "::warning::寫入 $1 失敗（第 $i 次），$((i * 20)) 秒後重試"; sleep $((i * 20))
+            done
+            return 1
+          }
           # LINE 機器人（每日一檔推到群組）：webhook 驗簽章與回覆用
           for n in LINE_CHANNEL_SECRET LINE_CHANNEL_ACCESS_TOKEN; do
-            [ -n "${!n}" ] && printf '%s' "${!n}" | wrangler pages secret put "$n" --project-name craig-finance
+            if [ -n "${!n}" ]; then put "$n"; fi
           done
           if [ -z "$PORTFOLIO_PASSWORD" ] || [ -z "$SESSION_SECRET" ]; then
             echo "::warning::還沒設定 PORTFOLIO_PASSWORD，投資頁會維持鎖住"
             exit 0
           fi
-          printf '%s' "$PORTFOLIO_PASSWORD" | wrangler pages secret put PORTFOLIO_PASSWORD --project-name craig-finance
-          printf '%s' "$SESSION_SECRET" | wrangler pages secret put SESSION_SECRET --project-name craig-finance
+          put PORTFOLIO_PASSWORD
+          put SESSION_SECRET
           if [ -n "$GROQ_API_KEY" ]; then
-            printf '%s' "$GROQ_API_KEY" | wrangler pages secret put GROQ_API_KEY --project-name craig-finance
+            put GROQ_API_KEY
           else
             echo "::warning::沒有 GROQ_API_KEY，AI 投資顧問無法回答"
           fi
@@ -346,7 +354,13 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: wrangler pages deploy site --project-name=craig-finance --branch=main
+        run: |
+          # Cloudflare API 偶爾失敗，重試 3 次
+          for i in 1 2 3; do
+            wrangler pages deploy site --project-name=craig-finance --branch=main && exit 0
+            echo "::warning::部署失敗（第 $i 次），$((i * 30)) 秒後重試"; sleep $((i * 30))
+          done
+          exit 1
 
       # 準時排程器（scheduler/）：08:30 叫每日一檔、平日 13:50 叫股價快報。程式沒改就不重新部署
       - name: Deploy scheduler
