@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-02",
+ "code": "5347",
+ "name": "世界",
+ "market": "上櫃",
+ "industry": "半導體業",
+ "story": {
+  "title": "世界先進怎樣從記憶體起家，變身八吋晶圓代工？",
+  "one_liner": "從1994年成立到今天，世界先進專注八吋晶圓代工，服務台積電等大客戶。",
+  "industry": "世界先進是專業的八吋晶圓代工廠，提供晶圓製造服務。上游主要是矽晶圓供應商，下游客戶包括台積電、聯電等晶圓代工大廠，競爭者以同樣提供8吋製程的代工廠為主。",
+  "history": [
+   {
+    "when": "1994",
+    "what": "在新竹科學園區成立，資本額140億台幣，由台積電等13家公司共同出資。"
+   },
+   {
+    "when": "1998",
+    "what": "以科技類股掛牌上櫃，主要股東包括台積電、國家發展基金。"
+   },
+   {
+    "when": "2000",
+    "what": "因DRAM市場崩跌，宣布退出記憶體產業，轉型為晶圓代工。"
+   },
+   {
+    "when": "2007",
+    "what": "收購華邦電八吋廠，擴大台灣本土產能。"
+   },
+   {
+    "when": "2023",
+    "what": "平均月產能約27.9萬片8吋晶圓，持續服務半導體供應鏈。"
+   }
+  ],
+  "now": [],
+  "opportunities": [
+   "全球半導體需求回暖，8吋製程仍是成熟節點，適合車用與物聯網晶片。",
+   "新加坡Fab 3E的併購提升產能，可支援更多國際客戶的訂單。"
+  ],
+  "risks": [
+   "8吋製程逐漸被12吋與更先進節點取代，需求可能受限。",
+   "原物料價格波動與匯率變動，可能影響毛利率。"
+  ],
+  "watch": [
+   "2027年VSMC 12吋廠量產進度",
+   "每季營收與月產能利用率",
+   "主要客戶的訂單變化"
+  ],
+  "terms": [
+   {
+    "term": "晶圓代工",
+    "plain": "指不自行設計晶片，而是提供製造晶圓的服務，客戶只負責設計。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E6%99%B6%E5%9C%93%E4%BB%A3%E5%B7%A5",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "八吋晶圓",
+    "plain": "",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E5%85%AB%E5%90%8B%E6%99%B6%E5%9C%93&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "產能利用率",
+    "plain": "實際生產的晶圓量佔可用產能的比例，高利用率代表工廠運作效率好。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E7%94%A2%E8%83%BD%E5%88%A9%E7%94%A8%E7%8E%87&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
+  },
+  {
+   "label": "維基百科：世界先進",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%96%E7%95%8C%E5%85%88%E9%80%B2"
+  },
+  {
+   "label": "鉅亨網 2026-12-01：第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰",
+   "url": "https://news.cnyes.com/news/id/6676868"
+  },
+  {
+   "label": "世界 官方網站",
+   "url": "https://www.vis.com.tw"
+  }
+ ],
+ "dropped_sentences": 1,
+ "why": {
+  "digest_mentions": 10,
+  "news_7d": 1,
+  "weekly": false,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 126.5,
+  "rev_yoy": 20.5,
+  "rev_month": "2026-10",
+  "gross": 31.92,
+  "pe": 23.6,
+  "yield": 3.54
+ },
+ "generated_at": "2026-12-02T01:17+08:00"
+}
