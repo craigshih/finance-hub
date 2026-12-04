@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-04",
+ "code": "2485",
+ "name": "兆赫",
+ "market": "上市",
+ "industry": "通信網路業",
+ "story": {
+  "title": "兆赫如何從小廠成為低軌衛星網通關鍵？",
+  "one_liner": "從 1981 年創立的通信設備廠，現在是 SpaceX 衛星網路供應鏈成員。",
+  "industry": "兆赫屬於通信網路業，主要製造交換機、路由器等網路設備；上游是半導體與被動元件，下游客戶包括電信業者、資料中心與近期的衛星網路營運商；競爭對手有啟碁、友訊等本土網通公司。",
+  "history": [
+   {
+    "when": "1981",
+    "what": "兆赫電子在新北成立，專注通信網路硬體。"
+   },
+   {
+    "when": "2001",
+    "what": "公司於 9 月上市，資本額超過 31.7 億元。"
+   },
+   {
+    "when": "2026-11-26",
+    "what": "被報導加入 SpaceX 低軌衛星供應鏈，提供星鏈專用交換機。"
+   }
+  ],
+  "now": [
+   "2026-11-26 兆赫被列入 SpaceX 衛星供應鏈，供應約 2 萬台星鏈專用交換機。",
+   "公司持續公告財務資訊，符合集中交易市場資訊揭露標準。"
+  ],
+  "opportunities": [
+   "低軌衛星網路需求成長，可帶動交換機等高頻寬設備訂單。",
+   "5G 與未來 6G 基礎建設擴張，提升本公司在本土電信市場的營收機會。"
+  ],
+  "risks": [
+   "依賴單一大型客戶（如 SpaceX）可能導致營收波動。",
+   "通信設備毛利率偏低，成本上升會壓縮獲利空間。"
+  ],
+  "watch": [
+   "公司每季營收與毛利率變化。",
+   "與 SpaceX 合約續簽或擴大情形。",
+   "新產品（如 5G 核心交換機）上市進度。"
+  ],
+  "terms": [
+   {
+    "term": "低軌衛星",
+    "plain": "",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "星鏈",
+    "plain": "SpaceX 旗下的全球衛星寬頻服務，使用大量低軌衛星組成星座。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E6%98%9F%E9%93%BE",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "交換機",
+    "plain": "在網路中轉送資料封包的設備，類似交通指揮中心。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E4%BA%A4%E6%8F%9B%E6%A9%9F&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "鉅亨網 2026-12-03：兆赫:係因本公司有價證券於集中交易市場達公布注意交易資訊標準，故公布相關財務業務等重大訊息，以利投資人區別瞭解。",
+   "url": "https://news.cnyes.com/news/id/6679352"
+  },
+  {
+   "label": "鉅亨網 2026-12-02：盤中速報 - 兆赫(2485)股價拉至漲停，漲停價38.3元，成交14,346張",
+   "url": "https://news.cnyes.com/news/id/6677823"
+  },
+  {
+   "label": "鉅亨網 2026-12-01：盤中速報 - 兆赫(2485)股價拉至漲停，漲停價34.85元，成交3,823張",
+   "url": "https://news.cnyes.com/news/id/6676521"
+  },
+  {
+   "label": "鉅亨網 2026-11-30：盤中速報 - 兆赫(2485)股價拉至漲停，漲停價31.7元，成交5,873張",
+   "url": "https://news.cnyes.com/news/id/6675117"
+  },
+  {
+   "label": "鉅亨網 2026-11-27：盤中速報 - 兆赫(2485)股價拉至漲停，漲停價28.85元，成交7,250張",
+   "url": "https://news.cnyes.com/news/id/6673493"
+  },
+  {
+   "label": "鉅亨網 2026-11-26：〈焦點股〉SpaceX獲准部署百萬顆衛星 啟碁、兆赫、友訊強攻漲停領軍網通族群",
+   "url": "https://news.cnyes.com/news/id/6672049"
+  },
+  {
+   "label": "兆赫 官方網站",
+   "url": "http://www.zinwell.com.tw"
+  }
+ ],
+ "dropped_sentences": 1,
+ "why": {
+  "digest_mentions": 4,
+  "news_7d": 5,
+  "weekly": false,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 37.15,
+  "rev_yoy": -72.7,
+  "rev_month": "2026-10",
+  "gross": 16.22,
+  "pe": 43.71,
+  "yield": null
+ },
+ "generated_at": "2026-12-04T08:32+08:00",
+ "emailed_at": "2026-12-04T09:00+08:00",
+ "line_sent_at": "2026-12-04T09:00+08:00"
+}
