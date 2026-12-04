@@ -1,14 +1,5 @@
 [
 {
-"date": "2026-09-04",
-"foreign": 562.1,
-"trust": -9.1,
-"dealer": 63.7,
-"total": 616.7,
-"margin_yi": 5818.9,
-"margin_chg_yi": 31.6
-},
-{
 "date": "2026-09-07",
 "foreign": 883.1,
 "trust": 87.2,
@@ -538,5 +529,14 @@
 "total": 508.4,
 "margin_yi": 4378.9,
 "margin_chg_yi": 37.1
+},
+{
+"date": "2026-12-04",
+"foreign": -412.2,
+"trust": 74.1,
+"dealer": -49.2,
+"total": -387.3,
+"margin_yi": 4369.8,
+"margin_chg_yi": -9.1
 }
 ]
