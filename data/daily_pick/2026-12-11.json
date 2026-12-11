@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-11",
+ "code": "2467",
+ "name": "志聖",
+ "market": "上市",
+ "industry": "電子零組件業",
+ "story": {
+  "title": "志聖如何從儀器製造到高階載板設備？",
+  "one_liner": "志聖從1966年儀器製造起家，現在是半導體製程設備供應商。",
+  "industry": "志聖屬於電子零組件業，主要提供半導體製程設備與高階載板機台。上游是半導體材料與精密機械零件，下游客戶包括晶圓代工與封測廠，競爭對手多為同業設備製造商。",
+  "history": [
+   {
+    "when": "1966",
+    "what": "梁氏三兄弟創立一成儀器製造所，為志聖前身。"
+   },
+   {
+    "when": "1978",
+    "what": "在新北林口正式成立志聖工業股份有限公司。"
+   },
+   {
+    "when": "1999",
+    "what": "股票於櫃檯買賣中心上櫃。"
+   },
+   {
+    "when": "2001",
+    "what": "轉為臺灣證券交易所上市（代號 2467）。"
+   },
+   {
+    "when": "2026-10",
+    "what": "AI 推升高階載板設備需求，志聖於 TPCA 展亮相。"
+   },
+   {
+    "when": "2026-12",
+    "what": "11 月營收 101.84 億元，年增 97.09%。"
+   }
+  ],
+  "now": [
+   "2026-10-19 參加 TPCA 展，展示 G2C+ 聯盟的高階載板設備。",
+   "2026-10-19 子公司蘇州創峰光電宣布增資，擴大智能科技研發。",
+   "2026-12-01 受邀元大證券 Q4 聯合法人說明會，說明 115 年第 3 季財報。",
+   "2026-11-30 受邀 Jefferies 與富邦證券 4Q26 Tech Trip，說明營運概況。"
+  ],
+  "opportunities": [
+   "AI 應用提升高階載板設備需求，帶動訂單成長。",
+   "子公司增資擴充智能製程技術，可開發新產品線。"
+  ],
+  "risks": [
+   "半導體產業景氣波動，設備需求易受循環影響。",
+   "國際貿易限制可能影響零組件供應鏈。"
+  ],
+  "watch": [
+   "下一季財報說明會內容。",
+   "子公司增資後的研發進度與新產品發布。"
+  ],
+  "terms": [
+   {
+    "term": "高階載板設備",
+    "plain": "用於製作高密度、先進封裝的機台，支援 AI 與 5G 晶片需求。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E9%AB%98%E9%9A%8E%E8%BC%89%E6%9D%BF%E8%A8%AD%E5%82%99&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "G2C+ 聯盟",
+    "plain": "志聖與其他廠商組成的合作平台，聚焦高階載板技術研發。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=G2C%2B%20%E8%81%AF%E7%9B%9F&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "TPCA 展",
+    "plain": "台北國際電子展，展示半導體與電子零組件新技術的年度盛會。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=TPCA%20%E5%B1%95&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：志聖工業",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BF%97%E8%81%96%E5%B7%A5%E6%A5%AD"
+  },
+  {
+   "label": "鉅亨網 2026-12-10：志聖:澄清115年12月10日媒體報導",
+   "url": "https://news.cnyes.com/news/id/6688029"
+  },
+  {
+   "label": "鉅亨網 2026-12-09：志聖11月營收11.48億元年增97.09% 1—11月達101.84億元",
+   "url": "https://news.cnyes.com/news/id/6685701"
+  },
+  {
+   "label": "鉅亨網 2026-12-01：志聖:本公司受邀參加由元大證券舉辦之 「G2C+ Q4聯合法人說明會」，會中就本公司115年第3季之財務報告相關資訊暨營運概況進行說明。",
+   "url": "https://news.cnyes.com/news/id/6677035"
+  },
+  {
+   "label": "鉅亨網 2026-11-30：志聖:本公司受邀參加由Jefferies與富邦證券合辦之 「4Q26 Tech Trip」，會中就本公司115年第3季之財務報告相關資訊暨營運概況進行說明。",
+   "url": "https://news.cnyes.com/news/id/6675758"
+  },
+  {
+   "label": "鉅亨網 2026-10-19：AI推升高階載板設備需求 志聖攜G2C+聯盟亮相TPCA展",
+   "url": "https://news.cnyes.com/news/id/6633468"
+  },
+  {
+   "label": "鉅亨網 2026-10-19：志聖:代子公司蘇州創峰光電科技有限公司公告擬增資蘇州創峰光電智能科技有限公司",
+   "url": "https://news.cnyes.com/news/id/6633531"
+  },
+  {
+   "label": "志聖 官方網站",
+   "url": "https://www.csun.com.tw"
+  }
+ ],
+ "dropped_sentences": 1,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 2,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 290.5,
+  "rev_yoy": 80.7,
+  "rev_month": "2026-10",
+  "gross": 46.95,
+  "pe": 23.93,
+  "yield": 1.89
+ },
+ "generated_at": "2026-12-11T08:32+08:00",
+ "emailed_at": "2026-12-11T09:00+08:00",
+ "line_sent_at": "2026-12-11T09:00+08:00"
+}
