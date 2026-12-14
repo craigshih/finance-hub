@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-14",
+ "code": "7750",
+ "name": "新代",
+ "market": "上市",
+ "industry": "電機機械",
+ "story": {
+  "title": "新代科技要怎麼從電機機械起家，走向區塊鏈代幣標準？",
+  "one_liner": "新代科技從1995年創立電機機械公司，近期涉足區塊鏈代幣標準開發。",
+  "industry": "新代科技屬電機機械產業，主要生產高精度機械零件，供應給半導體設備與自動化設備廠商，上游是鋼材與精密加工材料，下游客戶包括台積電等大型代工廠，競爭者有其他機械零件製造商。",
+  "history": [
+   {
+    "when": "1995",
+    "what": "公司在新竹科學園區成立，開始製造電機機械零組件"
+   },
+   {
+    "when": "2025",
+    "what": "於2025年9月在台灣證券交易所上市"
+   },
+   {
+    "when": "2026-12-09",
+    "what": "BNB Chain發布新代幣標準CAS20，與新代科技合作研發"
+   }
+  ],
+  "now": [
+   "與BNB Chain合作，開發符合CAS20標準的穩定幣與真實資產代幣（RWA）"
+  ],
+  "opportunities": [
+   "區塊鏈代幣標準需求增長，可為公司開闢新營收來源",
+   "半導體設備升級帶動高精度機械零件需求持續上升"
+  ],
+  "risks": [
+   "區塊鏈市場波動大，代幣標準若未被廣泛採用可能影響投資回報",
+   "產業競爭激烈，若技術升級速度不及競爭者，可能失去市場份額"
+  ],
+  "watch": [
+   "CAS20標準的實際應用案例與合作夥伴公告",
+   "公司法說會中對新事業的進度說明"
+  ],
+  "terms": [
+   {
+    "term": "Syntec",
+    "plain": "新代科技的英文簡稱，代表公司在國際市場的品牌名稱",
+    "url": "https://zh.wikipedia.org/w/index.php?search=Syntec&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "CAS20",
+    "plain": "BNB Chain推出的代幣標準，支援穩定幣與真實資產代幣（RWA）",
+    "url": "https://zh.wikipedia.org/w/index.php?search=CAS20&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "電機機械",
+    "plain": "製造與電機、機械相關的零組件與設備，屬於高精密製造產業",
+    "url": "https://zh.wikipedia.org/zh-tw/%E9%9B%BB%E6%A9%9F%E6%A9%9F%E6%A2%B0",
+    "url_label": "維基百科"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：新代特尔斯奥",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E4%BB%A3%E7%89%B9%E5%B0%94%E6%96%AF%E5%A5%A5"
+  },
+  {
+   "label": "鉅亨網 2026-12-09：BNB Chain推出面向穩定幣和RWA的新代幣標準CAS20",
+   "url": "https://news.cnyes.com/news/id/6687272"
+  },
+  {
+   "label": "鉅亨網 2026-09-10：Flop Labs披露最新代幣經濟學草案：無VC、無預售，第10年總供應量181億枚",
+   "url": "https://news.cnyes.com/news/id/6602962"
+  },
+  {
+   "label": "鉅亨網 2026-08-23：Eric Trump否認川普將推出新代幣，稱相關消息不實且具有欺詐性",
+   "url": "https://news.cnyes.com/news/id/6584543"
+  },
+  {
+   "label": "鉅亨網 2026-08-20：Cronos 聯創：Q4 將公佈 CRO 新代幣經濟學，擬推進收入回購銷毀等",
+   "url": "https://news.cnyes.com/news/id/6582856"
+  },
+  {
+   "label": "鉅亨網 2026-08-18：「牛來」發行地址再次發行新代幣「牛來了」、「Moo」",
+   "url": "https://news.cnyes.com/news/id/6580005"
+  },
+  {
+   "label": "鉅亨網 2026-08-17：「牛來」發行地址2小時前發行新代幣「絆倒體」",
+   "url": "https://news.cnyes.com/news/id/6579124"
+  },
+  {
+   "label": "新代 官方網站",
+   "url": "https://www.syntecclub.com"
+  }
+ ],
+ "dropped_sentences": 2,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 1,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 1245.0,
+  "rev_yoy": 146.2,
+  "rev_month": "2026-11",
+  "gross": 45.31,
+  "pe": 16.27,
+  "yield": 1.29
+ },
+ "generated_at": "2026-12-14T08:32+08:00",
+ "emailed_at": "2026-12-14T09:00+08:00",
+ "line_sent_at": "2026-12-14T09:00+08:00"
+}
