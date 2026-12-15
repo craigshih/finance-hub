@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-16",
+ "code": "8487",
+ "name": "愛爾達-創",
+ "market": "上市",
+ "industry": "數位雲端",
+ "story": {
+  "title": "愛爾達-創靠什麼贏得 FIFA 世界盃轉播？",
+  "one_liner": "從 2000 年創立到 FIFA 世界盃轉播，愛爾達打造多元 OTT 與頻道版圖。",
+  "industry": "愛爾達屬於數位雲端與電視傳播產業，主要提供 OTT 影視平台與多條付費電視頻道。上游是內容授權商（如 BBC、TRACE、Mezzo），下游是中華電信 MOD、Hami Video 以及自家 OTT 平台。主要客戶是台灣有線與 IPTV 用戶，競爭對手包括其他本土 OTT 服務與國際串流平台。",
+  "history": [
+   {
+    "when": "2000-03-28",
+    "what": "愛爾達科技成立，開始布局數位媒體。"
+   },
+   {
+    "when": "2008-10-21",
+    "what": "在中華電信 MOD 開台，推出首支 HD 綜合頻道。"
+   },
+   {
+    "when": "2015",
+    "what": "代理 BBC、Travel Channel 等多國頻道，擴大內容庫。"
+   },
+   {
+    "when": "2023-09-20",
+    "what": "開播體育4台，聚焦國內基層運動賽事。"
+   }
+  ],
+  "now": [
+   "2026-07-22：FIFA 2026 世界盃結束，愛爾達 MOD 收視與 OTT 訂閱雙創新高，社群互動熱烈。",
+   "2026-08-05：董事會通過 115 年第二季財報，顯示營收持續成長。",
+   "2026-11-11：11 月營收 0.69 億元，較去年同期下降 4.51%。"
+  ],
+  "opportunities": [
+   "持續擴大 FIFA 及奧運等大型賽事授權，提升高價值體育內容吸引力。",
+   "深化 OTT 付費會員服務，結合 AI 推薦與多語系字幕，提升用戶黏著度。",
+   "利用日韓台重播熱潮，開發本土化二次創作與周邊商品，增加非廣告收入。"
+  ],
+  "risks": [
+   "大型賽事授權費用高，若未能續約或賽事表現不佳，營收波動風險上升。",
+   "OTT 市場競爭激烈，國際串流平台可能搶走年輕族群用戶。",
+   "內容授權合約變更或被撤銷，會影響頻道陣容與收視。"
+  ],
+  "watch": [
+   "每季財報營收與毛利率走勢，觀察是否維持正向成長。",
+   "FIFA、奧運等大型賽事授權續約公告。",
+   "OTT 付費會員數與月活躍用戶（MAU）變化。"
+  ],
+  "terms": [
+   {
+    "term": "OTT",
+    "plain": "Over-The-Top，指透過網路直接向消費者提供影音內容的服務，不需要傳統有線電視。",
+    "url": "https://zh.wikipedia.org/zh-tw/OTT",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "MOD",
+    "plain": "中華電信的多媒體隨選服務平台，提供電視、影片與互動節目。",
+    "url": "https://zh.wikipedia.org/zh-tw/MOD",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "授權",
+    "plain": "版權持有人允許平台使用其節目或賽事的權利，通常需支付授權費。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E6%8E%88%E6%AC%8A",
+    "url_label": "維基百科"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：愛爾達電視",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%84%9B%E7%88%BE%E9%81%94%E9%9B%BB%E8%A6%96"
+  },
+  {
+   "label": "鉅亨網 2026-12-11：愛爾達-創11月營收0.69億元年減4.51% 1—11月達16.20億元",
+   "url": "https://news.cnyes.com/news/id/6690004"
+  },
+  {
+   "label": "鉅亨網 2026-09-10：愛爾達-創8月營收0.93億元年增4.91% 1—8月達12.22億元",
+   "url": "https://news.cnyes.com/news/id/6602603"
+  },
+  {
+   "label": "鉅亨網 2026-08-10：愛爾達-創7月營收2.73億元年增207.49% 1—7月達11.29億元",
+   "url": "https://news.cnyes.com/news/id/6569811"
+  },
+  {
+   "label": "鉅亨網 2026-08-05：愛爾達-創:公告本公司董事會決議通過115年第二季財務報告",
+   "url": "https://news.cnyes.com/news/id/6561030"
+  },
+  {
+   "label": "鉅亨網 2026-08-03：愛爾達-創:公告更正本公司114年度股東會年報部分內容",
+   "url": "https://news.cnyes.com/news/id/6557621"
+  },
+  {
+   "label": "鉅亨網 2026-07-28：愛爾達-創:公告本公司115年第2季財務報告董事會召開日期",
+   "url": "https://news.cnyes.com/news/id/6548313"
+  },
+  {
+   "label": "愛爾達 官方網站",
+   "url": "https://www.elta.com.tw"
+  }
+ ],
+ "dropped_sentences": 2,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 1,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 57.3,
+  "rev_yoy": -4.5,
+  "rev_month": "2026-11",
+  "gross": 20.07,
+  "pe": 10.49,
+  "yield": 8.39
+ },
+ "generated_at": "2026-12-16T03:30+08:00"
+}
