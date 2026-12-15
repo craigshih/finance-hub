@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-15",
+ "code": "6187",
+ "name": "萬潤",
+ "market": "上櫃",
+ "industry": "半導體業",
+ "story": {
+  "title": "萬潤怎麼從小工廠變成半導體封裝關鍵設備供應商？",
+  "one_liner": "專注貼合、點膠、光學檢測，服務全球半導體封測大廠的萬潤。",
+  "industry": "萬潤在半導體後段製程設備產業中，提供貼合（Attach）、點膠（Dispensing）與光學檢測（AOI）等關鍵機台。上游是半導體晶圓與封裝材料供應商，下游則是封測廠、被動元件與光電整合廠商。主要客戶包括日月光等大型封測公司，競爭對手為其他封裝設備廠商。",
+  "history": [
+   {
+    "when": "1996",
+    "what": "公司成立，聚焦半導體後段製程自動化設備"
+   },
+   {
+    "when": "2002",
+    "what": "掛牌上櫃，開始提供高精度封裝解決方案"
+   },
+   {
+    "when": "2026-08",
+    "what": "訂單展望至2027 Q2，點膠技術持續突破"
+   },
+   {
+    "when": "2026-09",
+    "what": "受邀參加 BofA 2026 Asia Pacific Conference 與 UBS Taiwan Summit 2026"
+   },
+   {
+    "when": "2026-11",
+    "what": "11月營收10.19億，年增 234.67%"
+   }
+  ],
+  "now": [
+   "11月營收10.19億元，年增 234.67%，顯示訂單持續快速成長",
+   "受日月光子公司採購萬潤機台，擴大在封測產線的佈局",
+   "受邀參加多場國際半導體會議，提升品牌能見度與合作機會"
+  ],
+  "opportunities": [
+   "AI 與高效能運算需求推動先進封裝，帶動點膠與光學檢測設備需求上升",
+   "矽光子與 CPO（Co-Packaged Optics）技術布局，可開拓光電高速傳輸新市場",
+   "全球客戶在美國、東南亞等地擴產，需在地化服務，提升營收"
+  ],
+  "risks": [
+   "半導體產業景氣波動，封測需求下降會直接影響設備訂單",
+   "新技術研發投入大，若無法快速商業化可能拖累毛利",
+   "供應鏈緊張（如光學鏡頭、精密零件）可能導致交期延長"
+  ],
+  "watch": [
+   "2027 年第二季訂單執行情況",
+   "公司每季營收與毛利率走勢",
+   "新產品（矽光子、CPO）原型機交付進度"
+  ],
+  "terms": [
+   {
+    "term": "貼合（Attach）",
+    "plain": "將晶圓與基板或散熱片等部件精確黏合的製程",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E8%B2%BC%E5%90%88%EF%BC%88Attach%EF%BC%89&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "點膠（Dispensing）",
+    "plain": "在封裝過程中精確滴入導電或黏合膠的技術",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E9%BB%9E%E8%86%A0%EF%BC%88Dispensing%EF%BC%89&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "光學檢測（AOI）",
+    "plain": "利用相機與影像演算法檢查封裝缺陷的自動化檢測",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E5%85%89%E5%AD%B8%E6%AA%A2%E6%B8%AC%EF%BC%88AOI%EF%BC%89&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "矽光子（SiPh）",
+    "plain": "利用矽材料製作光訊號傳輸元件，適用於高速資料中心",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E7%9F%BD%E5%85%89%E5%AD%90%EF%BC%88SiPh%EF%BC%89&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "CPO（Co-Packaged Opti",
+    "plain": "將光學元件與電子晶片同封在同一封裝內，提升傳輸效能",
+    "url": "https://zh.wikipedia.org/w/index.php?search=CPO%EF%BC%88Co-Packaged%20Opti&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
+  },
+  {
+   "label": "維基百科：萬潤科技",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%90%AC%E6%BD%A4%E7%A7%91%E6%8A%80"
+  },
+  {
+   "label": "鉅亨網 2026-12-09：萬潤11月營收10.19億元年增234.67% 1—11月達90.86億元",
+   "url": "https://news.cnyes.com/news/id/6686915"
+  },
+  {
+   "label": "鉅亨網 2026-10-16：萬潤9月營收11.60億元年增109.24% 1—9月達70.90億元",
+   "url": "https://news.cnyes.com/news/id/6631706"
+  },
+  {
+   "label": "鉅亨網 2026-10-14：萬潤:因本公司有價證券於集中交易市場達公布注意交易資訊標準，故公布相關訊息，以利投資人區別瞭解。",
+   "url": "https://news.cnyes.com/news/id/6630340"
+  },
+  {
+   "label": "鉅亨網 2026-09-17：萬潤:本公司受邀參加「BofA 2026 Asia Pacific Conference」",
+   "url": "https://news.cnyes.com/news/id/6609180"
+  },
+  {
+   "label": "鉅亨網 2026-09-16：日月光投控:代子公司日月光半導體製造(股)公司公告向萬潤科技股份有限公司取得供營業用之機器設備",
+   "url": "https://news.cnyes.com/news/id/6608221"
+  },
+  {
+   "label": "鉅亨網 2026-09-14：萬潤:本公司受邀參加「UBS Taiwan Summit 2026」",
+   "url": "https://news.cnyes.com/news/id/6605924"
+  },
+  {
+   "label": "萬潤 官方網站",
+   "url": "https://www.allring-tech.com.tw"
+  }
+ ],
+ "dropped_sentences": 0,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 1,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 683.0,
+  "rev_yoy": 234.7,
+  "rev_month": "2026-11",
+  "gross": 51.22,
+  "pe": 29.19,
+  "yield": 1.71
+ },
+ "generated_at": "2026-12-15T08:32+08:00",
+ "emailed_at": "2026-12-15T09:00+08:00",
+ "line_sent_at": "2026-12-15T09:00+08:00"
+}
