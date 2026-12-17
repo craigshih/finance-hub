@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-17",
+ "code": "5287",
+ "name": "數字",
+ "market": "上櫃",
+ "industry": "數位雲端",
+ "story": {
+  "title": "數字科技如何從房屋平台變身多元網路帝國？",
+  "one_liner": "從 591 房屋網到 518 熊班，數字科技打造全方位線上服務平台。",
+  "industry": "數字科技屬於數位雲端產業，主要經營多元線上平台（房屋、汽車、人才、電商等），上游為雲端基礎建設與廣告流量，下游為廣大消費者與企業客戶，競爭者包括 591、518 及其他垂直型平台。",
+  "history": [
+   {
+    "when": "2007",
+    "what": "成立數字科技股份有限公司，同時推出 591 房屋交易網。"
+   },
+   {
+    "when": "2009",
+    "what": "擴張至 8891 汽車交易網、518 人力銀行，並在中國設立子公司。"
+   },
+   {
+    "when": "2014",
+    "what": "正式在上櫃市場掛牌，並成立 101 名品會與香港 591 房屋交易網。"
+   },
+   {
+    "when": "2016",
+    "what": "推出 100 室內設計與結婚吧，進一步多元化服務。"
+   },
+   {
+    "when": "2021",
+    "what": "518 人力銀行更名為 518 熊班，持續深化人力資源平台。"
+   }
+  ],
+  "now": [],
+  "opportunities": [
+   "持續擴大平台生態系，跨平台流量可提升廣告與交易收入。",
+   "深耕人力資源服務，AI 配對與遠距工作需求上升提供成長空間。"
+  ],
+  "risks": [
+   "平台間競爭激烈，若流量被大型平台奪走可能影響營收。",
+   "過去曾有資料與公平交易爭議，法規風險需持續關注。"
+  ],
+  "watch": [
+   "每季營收與毛利率變化，觀察平台整合效益。",
+   "年度股東會與法說會，留意新平台或併購計畫。"
+  ],
+  "terms": [
+   {
+    "term": "上櫃",
+    "plain": "指公司在證券交易所的上櫃市場掛牌交易，屬於公開發行的公司形態。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E6%9F%9C%E5%8F%B0%E4%B9%B0%E5%8D%96",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "平台生態系",
+    "plain": "公司旗下多個互相連結的線上服務，透過流量與資料共享提升整體價值。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E5%B9%B3%E5%8F%B0%E7%94%9F%E6%85%8B%E7%B3%BB&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "毛利率",
+    "plain": "營業收入扣除直接成本後的比例，反映產品或服務的獲利能力。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E6%AF%9B%E5%88%A9%E7%8E%87",
+    "url_label": "維基百科"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
+  },
+  {
+   "label": "維基百科：數字科技",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%95%B8%E5%AD%97%E7%A7%91%E6%8A%80"
+  },
+  {
+   "label": "鉅亨網 2026-12-17：Coinbase推出寶可夢卡牌數字服務Coinbase Collect，支持抽卡、寄送及回售",
+   "url": "https://news.cnyes.com/news/id/6696170"
+  },
+  {
+   "label": "鉅亨網 2026-12-17：Coinbase在Base上線寶可夢，卡牌包以數字形式鑄造流轉",
+   "url": "https://news.cnyes.com/news/id/6696040"
+  },
+  {
+   "label": "數字 官方網站",
+   "url": "http://www.addcn.com"
+  }
+ ],
+ "dropped_sentences": 0,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 2,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 117.5,
+  "rev_yoy": -0.6,
+  "rev_month": "2026-11",
+  "gross": 68.82,
+  "pe": 8.36,
+  "yield": 9.49
+ },
+ "generated_at": "2026-12-17T08:36+08:00",
+ "emailed_at": "2026-12-17T09:00+08:00",
+ "line_sent_at": "2026-12-17T09:00+08:00"
+}
