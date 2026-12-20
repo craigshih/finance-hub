@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-20",
+ "code": "2345",
+ "name": "智邦",
+ "market": "上市",
+ "industry": "通信網路業",
+ "story": {
+  "title": "智邦怎麼從小工廠變成雲端交換機大廠？",
+  "one_liner": "從 1988 年創立到 AI 時代，智邦專注網路交換機與 AI 加速硬體。",
+  "industry": "智邦是通信網路業的 OEM/ODM，主要製造 100G、400G、800G 資料中心交換機、無線設備與 AI 加速卡。上游是晶片與半導體供應商，下游客戶包括 Amazon、HPE 等大型雲端與電信業者，競爭者有明泰、啟碁等同業。",
+  "history": [
+   {
+    "when": "1988",
+    "what": "智邦在新竹成立，開始做網路與通訊設備。"
+   },
+   {
+    "when": "1995",
+    "what": "完成首次公開發行，正式上市。"
+   },
+   {
+    "when": "1997",
+    "what": "收購 SMC Networks，擴大交換機產品線。"
+   },
+   {
+    "when": "2002",
+    "what": "與 SVA Group China 合資成立 SVA Accton，進軍中國市場。"
+   },
+   {
+    "when": "2021",
+    "what": "取得 Xsight Labs 股權，布局 AI 加速硬體。"
+   }
+  ],
+  "now": [
+   "2026-12-13：美國資安機構推動後量子密碼，智邦被點名受惠，正研發量子安全網通設備。",
+   "2026-12-19：因美國 BIS 黑名單誤列智邦英文名，智邦澄清與華運無關，已暫停與其物流合作，營運不受影響。"
+  ],
+  "opportunities": [
+   "後量子密碼標準將於 2027 年起成為新採購要求，智邦有機會成為主要供應商。",
+   "雲端資料中心持續升級至 800G 交換機，智邦的高階交換機可抓住成長需求。",
+   "AI 加速硬體需求上升，智邦在 Xsight Labs 的投資可帶來新產品線。"
+  ],
+  "risks": [
+   "美國出口管制黑名單若再度波及，可能影響國際物流與供應鏈。",
+   "高階交換機市場競爭激烈，若客戶轉向其他 ODM 需警惕營收波動。",
+   "量子安全標準落實時間若延遲，相關投資回報可能受限。"
+  ],
+  "watch": [
+   "2027 年度的後量子密碼採購規範公告。",
+   "公司 2027 Q1 營收與毛利率變化。",
+   "AI 加速卡產品原型測試進度與客戶簽約情況。"
+  ],
+  "terms": [
+   {
+    "term": "OEM",
+    "plain": "原始設備製造商，代工生產給品牌客戶的產品。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%A3%E5%B7%A5%E7%94%9F%E4%BA%A7",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "ODM",
+    "plain": "原始設計製造商，除了代工還負責產品設計與研發。",
+    "url": "https://zh.wikipedia.org/zh-tw/ODM",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "後量子密碼",
+    "plain": "在量子電腦時代仍安全的加密技術，未來將成為新標準。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E5%BE%8C%E9%87%8F%E5%AD%90%E5%AF%86%E7%A2%BC&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "交換機",
+    "plain": "連接多台伺服器或網路設備的硬體，負責資料封包的轉發。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E4%BA%A4%E6%8F%9B%E6%A9%9F&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：智邦科技",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%99%BA%E9%82%A6%E7%A7%91%E6%8A%80"
+  },
+  {
+   "label": "鉅亨網 2026-12-19：遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
+   "url": "https://news.cnyes.com/news/id/6699326"
+  },
+  {
+   "label": "鉅亨網 2026-12-19：美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+   "url": "https://news.cnyes.com/news/id/6698917"
+  },
+  {
+   "label": "鉅亨網 2026-12-17：外資休假內資發力、鎖定被錯殺的超級大黑馬、欣興⊕、啟碁⊕、智邦⊕、佳能⊕",
+   "url": "https://news.cnyes.com/news/id/6696904"
+  },
+  {
+   "label": "鉅亨網 2026-12-16：止跌契機浮現、發財機會降臨、鎖定被錯殺的成長飆股、國巨、智邦、世芯⊕、啟碁⊕",
+   "url": "https://news.cnyes.com/news/id/6695098"
+  },
+  {
+   "label": "鉅亨網 2026-12-13：美國資安推進後量子密碼 集邦點名智邦、中磊、合勤控等臺系網通廠受惠升級潮",
+   "url": "https://news.cnyes.com/news/id/6691309"
+  },
+  {
+   "label": "經濟日報 ：亞馬遜財報超乎預期 帶旺智邦業績 股價亮燈漲停",
+   "url": "https://money.udn.com/money/amp/story/5607/9667042"
+  },
+  {
+   "label": "智邦 官方網站",
+   "url": "http://www.accton.com"
+  }
+ ],
+ "dropped_sentences": 0,
+ "why": {
+  "digest_mentions": 9,
+  "news_7d": 5,
+  "weekly": false,
+  "supply": true
+ },
+ "snapshot": {
+  "close": 1840.0,
+  "rev_yoy": 106.6,
+  "rev_month": "2026-11",
+  "gross": 18.79,
+  "pe": 25.19,
+  "yield": 0.82
+ },
+ "generated_at": "2026-12-20T08:32+08:00",
+ "emailed_at": "2026-12-20T09:00+08:00",
+ "line_sent_at": "2026-12-20T09:00+08:00"
+}
