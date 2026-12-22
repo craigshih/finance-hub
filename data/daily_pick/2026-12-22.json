@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-22",
+ "code": "6669",
+ "name": "緯穎",
+ "market": "上市",
+ "industry": "電腦及週邊設備業",
+ "story": {
+  "title": "緯穎怎麼從子公司變成全球AI伺服器大廠？",
+  "one_liner": "提供超大型資料中心與AI伺服器，營收2026年11月年增77%。",
+  "industry": "緯穎屬電腦及週邊設備業，主要生產超大型資料中心（Hyperscale Data Center）與AI伺服器。上游供應NVIDIA晶片與冷卻系統，下游客戶為全球雲端巨頭如Meta、Microsoft、Amazon，競爭者包括緯創與其他伺服器代工廠。",
+  "history": [
+   {
+    "when": "2012",
+    "what": "公司於3月3日成立，開始提供伺服器機櫃。"
+   },
+   {
+    "when": "2013",
+    "what": "加入台灣開放運算計畫，與多家業者共同推動開源硬體。"
+   },
+   {
+    "when": "2019",
+    "what": "3月27日於臺證所上市，正式成為公開公司。"
+   },
+   {
+    "when": "2020",
+    "what": "6月5日被納入台灣50指數，提升市場能見度。"
+   },
+   {
+    "when": "2023",
+    "what": "AI伺服器佔全球採購近50%，客戶包括Meta、Microsoft、AWS。"
+   },
+   {
+    "when": "2024",
+    "what": "在NVIDIA GTC展示Grace超級晶片解決方案，獲TIME永續評選。"
+   }
+  ],
+  "now": [
+   "2026-12-16 子公司Wiwynn Technology取得新營業設備，提升產能。",
+   "2026-12-16 子公司進行建築物改良，優化生產環境。",
+   "2026-12-16 墨西哥子公司取得兩筆不動產使用權，擴大海外布局。",
+   "2026-12-09 11月營收1715.66億元，年增77.08%。"
+  ],
+  "opportunities": [
+   "AI伺服器需求持續成長，尤其大型雲端服務商持續擴充算力。",
+   "液冷技術量產，預計2027上半年可取代氣冷，提升效能與能源效率。",
+   "永續排名提升，可吸引ESG資金與政府採購。"
+  ],
+  "risks": [
+   "營收高度依賴少數大型雲端客戶，客戶需求變化風險大。",
+   "大量資本支出與海外擴張可能影響現金流。",
+   "伺服器代工競爭激烈，價格與技術創新壓力持續。"
+  ],
+  "watch": [
+   "每月營收與年增率變化。",
+   "首次無擔保公司債募集進度與利率。",
+   "液冷平台量產時間表與客戶訂單情況。"
+  ],
+  "terms": [
+   {
+    "term": "Hyperscale Data Cent",
+    "plain": "超大型資料中心，提供海量運算與儲存，服務全球雲端需求。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=Hyperscale%20Data%20Cent&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "AI伺服器",
+    "plain": "專為人工智慧模型訓練與推理設計的高效能伺服器，通常搭配GPU加速。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=AI%E4%BC%BA%E6%9C%8D%E5%99%A8&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "液冷",
+    "plain": "利用液體直接冷卻伺服器元件的散熱技術，較氣冷效率更高，適合高功耗AI運算。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E6%B6%B2%E5%86%B7%E5%BC%8F%E7%99%BC%E5%8B%95%E6%A9%9F",
+    "url_label": "維基百科"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：緯穎科技",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%B7%AF%E7%A9%8E%E7%A7%91%E6%8A%80"
+  },
+  {
+   "label": "鉅亨網 2026-12-16：緯穎:代⼦公司Wiwynn Technology Corporation公告向非關係人取得營業使用設備",
+   "url": "https://news.cnyes.com/news/id/6695732"
+  },
+  {
+   "label": "鉅亨網 2026-12-16：緯穎:代⼦公司Wiwynn Technology Corporation公告進行建築物改良",
+   "url": "https://news.cnyes.com/news/id/6695731"
+  },
+  {
+   "label": "鉅亨網 2026-12-16：緯穎:代子公司Wiwynn Mexico, S.A. de C.V.公告取得二筆不動產使用權資產(調整租約租金及租期)",
+   "url": "https://news.cnyes.com/news/id/6695729"
+  },
+  {
+   "label": "鉅亨網 2026-12-16：緯穎:公告本公司國內第一次無擔保轉換公司債申請延長募集期間三個月，業經金融監督管理委員會准予備查",
+   "url": "https://news.cnyes.com/news/id/6695730"
+  },
+  {
+   "label": "鉅亨網 2026-12-16：〈焦點股〉買盤湧進 緯穎亮紅燈站回1500元關卡拚收復月線",
+   "url": "https://news.cnyes.com/news/id/6684681"
+  },
+  {
+   "label": "鉅亨網 2026-12-09：緯穎11月營收1715.66億元年增77.08% 1—11月達13259.76億元",
+   "url": "https://news.cnyes.com/news/id/6687011"
+  },
+  {
+   "label": "自由時報 2023-08-08：緯穎3大AI客戶佔有率提升 馬國新廠強化出貨中東",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/4390146"
+  },
+  {
+   "label": "緯穎 官方網站",
+   "url": "https://www.wiwynn.com"
+  }
+ ],
+ "dropped_sentences": 0,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 5,
+  "weekly": true,
+  "supply": true
+ },
+ "snapshot": {
+  "close": 1675.0,
+  "rev_yoy": 77.1,
+  "rev_month": "2026-11",
+  "gross": 8.61,
+  "pe": 14.78,
+  "yield": 9.8
+ },
+ "generated_at": "2026-12-22T08:36+08:00",
+ "emailed_at": "2026-12-22T09:00+08:00",
+ "line_sent_at": "2026-12-22T09:00+08:00"
+}
