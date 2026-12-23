@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-23",
+ "code": "3081",
+ "name": "聯亞",
+ "market": "上櫃",
+ "industry": "通信網路業",
+ "story": {
+  "title": "聯亞光電營收狂增 3 倍背後是什麼？",
+  "one_liner": "光通訊模組大廠聯亞，從 1997 年起步，近期營收年增超 3 倍。",
+  "industry": "聯亞屬於通信網路業，主要生產光纖模組與高速傳輸晶片，供應給電信設備商、資料中心與雲端服務商，客戶包括大型電信營運商與網路設備製造商，競爭對手有光寶科與宏碁光電等。",
+  "history": [
+   {
+    "when": "1997",
+    "what": "成立於台南，開始研發光通訊元件。"
+   },
+   {
+    "when": "2015",
+    "what": "於 7 月上市櫃，正式成為上櫃公司。"
+   },
+   {
+    "when": "2026-11",
+    "what": "11 月稅後純益 2.35 億元，年增 320%。"
+   }
+  ],
+  "now": [
+   "11 月營收年增 202%，EPS 2.31 元，顯示需求強勁。",
+   "第 3 季稅後純益 6.21 億元，年增 527%，營運表現持續加速。"
+  ],
+  "opportunities": [
+   "800G、1.6T 高速傳輸需求升溫，帶動模組出貨。",
+   "資料中心擴建與 5G 部署，提升光通訊元件需求。"
+  ],
+  "risks": [
+   "高階製程設備投資大，資本支出可能影響現金流。",
+   "客戶集中度高，若主要電信商需求下降，營收波動。"
+  ],
+  "watch": [
+   "第四季營收是否回到季增軌道。",
+   "新產品 800G 模組量產進度。",
+   "年度法說會營運指引變化。"
+  ],
+  "terms": [
+   {
+    "term": "光纖模組",
+    "plain": "將光訊號轉換為電訊號的關鍵零件，用於高速資料傳輸。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E5%85%89%E7%BA%96%E6%A8%A1%E7%B5%84&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "800G",
+    "plain": "每秒 800 吉位元的傳輸速率，屬於次世代高速網路規格。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=800G&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "1.6T",
+    "plain": "每秒 1.6 太位元的傳輸速率，未來資料中心的主要需求。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=1.6T&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
+  },
+  {
+   "label": "維基百科：聯亞集團",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%81%AF%E4%BA%9E%E9%9B%86%E5%9C%98"
+  },
+  {
+   "label": "鉅亨網 2026-12-21：聯亞自結11月獲利年增超過3倍 每股大賺2.31元",
+   "url": "https://news.cnyes.com/news/id/6700743"
+  },
+  {
+   "label": "鉅亨網 2026-12-21：聯亞:本公司有價證券近期多次達公布注意交易資訊標準，故公告相關訊息，以利投資人區別暸解",
+   "url": "https://news.cnyes.com/news/id/6700503"
+  },
+  {
+   "label": "聯亞 官方網站",
+   "url": "https://www.lmoc.com.tw/"
+  }
+ ],
+ "dropped_sentences": 0,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 2,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 1490.0,
+  "rev_yoy": 202.4,
+  "rev_month": "2026-11",
+  "gross": 57.26,
+  "pe": 95.03,
+  "yield": 0.27
+ },
+ "generated_at": "2026-12-23T08:35+08:00",
+ "emailed_at": "2026-12-23T09:00+08:00",
+ "line_sent_at": "2026-12-23T09:00+08:00"
+}
