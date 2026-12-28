@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-28",
+ "code": "2337",
+ "name": "旺宏",
+ "market": "上市",
+ "industry": "半導體業",
+ "story": {
+  "title": "旺宏怎麼從新創變成非揮發性記憶體領導者？",
+  "one_liner": "從1989年創立到提供全系列Serial NOR與NAND Flash，旺宏是全球少數完整產品線的記憶體廠。",
+  "industry": "旺宏是非揮發性記憶體（ROM、NOR Flash、NAND Flash）製造商，產品供應給消費電子、通訊、電腦、汽車與工業等領域。上游主要是晶圓代工與封裝測試，下游客戶包括全球大型系統整合商，競爭對手有三星、美光、華邦電與兆易創新。",
+  "history": [
+   {
+    "when": "1989-12",
+    "what": "吳敏求在新竹科學園區創立旺宏電子。"
+   },
+   {
+    "when": "1995-03",
+    "what": "公司於台灣證券交易所上市。"
+   },
+   {
+    "when": "2026-11",
+    "what": "營收79.80億元，年增226.5%。"
+   }
+  ],
+  "now": [
+   "2026-12-07：公布11月營收79.80億元，年增226.49%。",
+   "2026-12-03：受邀參加投資法人說明會，說明公司策略與未來布局。",
+   "2026-12-01：公告訂購新機器設備，提升產能與製程技術。"
+  ],
+  "opportunities": [
+   "持續擴大19奈米NAND Flash產能，抓住高階嵌入式市場需求。",
+   "推出e•MMC™與KGD（良裸晶粒）產品，滿足系統級封裝與車用電子需求。",
+   "深化與全球系統大廠的技術合作，開發次世代Flash解決方案。"
+  ],
+  "risks": [
+   "記憶體產業週期性波動，需求下降時營收易受衝擊。",
+   "先進製程競爭激烈，需持續投入研發與設備升級。",
+   "客戶集中度高，單一大客戶需求變化可能影響營收。"
+  ],
+  "watch": [
+   "新設備投產進度與產能利用率。",
+   "公司法說會與技術合作公告。"
+  ],
+  "terms": [
+   {
+    "term": "ROM",
+    "plain": "唯讀記憶體，只能讀取不能寫入，常用於儲存程式碼。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E5%94%AF%E8%AE%80%E8%A8%98%E6%86%B6%E9%AB%94",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "NOR Flash",
+    "plain": "一種非揮發性快閃記憶體，讀寫速度快，適合程式碼存取。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E9%97%AA%E5%AD%98",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "NAND Flash",
+    "plain": "容量大、成本低的快閃記憶體，廣泛用於儲存裝置。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E9%97%AA%E5%AD%98",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "e•MMC",
+    "plain": "嵌入式多媒體卡，結合NAND Flash與控制器，提供完整儲存解決方案。",
+    "url": "https://zh.wikipedia.org/zh-tw/MMC",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "KGD",
+    "plain": "良裸晶粒，指已測試合格的裸晶，可直接用於系統級封裝。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=KGD&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：旺宏電子",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%97%BA%E5%AE%8F%E9%9B%BB%E5%AD%90"
+  },
+  {
+   "label": "鉅亨網 2026-12-07：旺宏11月營收79.80億元年增226.49% 1—11月達702.24億元",
+   "url": "https://news.cnyes.com/news/id/6683080"
+  },
+  {
+   "label": "鉅亨網 2026-12-03：旺宏:本公司受邀參加投資法人說明會",
+   "url": "https://news.cnyes.com/news/id/6679348"
+  },
+  {
+   "label": "鉅亨網 2026-12-01：旺宏:本公司訂購機器設備公告",
+   "url": "https://news.cnyes.com/news/id/6677126"
+  },
+  {
+   "label": "鉅亨網 2026-10-22：旺宏:本公司訂購機器設備公告",
+   "url": "https://news.cnyes.com/news/id/6636022"
+  },
+  {
+   "label": "旺宏 官方網站",
+   "url": "http://www.macronix.com"
+  }
+ ],
+ "dropped_sentences": 3,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 0,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 59.4,
+  "rev_yoy": 226.5,
+  "rev_month": "2026-11",
+  "gross": 62.56,
+  "pe": 5.85,
+  "yield": null
+ },
+ "generated_at": "2026-12-28T08:34+08:00",
+ "emailed_at": "2026-12-28T09:00+08:00",
+ "line_sent_at": "2026-12-28T09:00+08:00"
+}
