@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-30",
+ "code": "4958",
+ "name": "臻鼎-KY",
+ "market": "上市",
+ "industry": "電子零組件業",
+ "story": {
+  "title": "臻鼎KY為什麼要投資AI製程的綠色PCB？",
+  "one_liner": "從2006年起家到今天的綠色PCB與智慧工廠，臻鼎KY正打造低碳供應鏈。",
+  "industry": "臻鼎KY是電子零組件業的PCB供應商，主要為Apple等大型手機品牌提供iPhone用高階電路板。上游是銅箔、樹脂等原料供應商，下游則是手機、筆電等終端品牌，競爭者包括欣興、南電等。",
+  "history": [
+   {
+    "when": "2006",
+    "what": "公司於6月成立，專注印刷電路板（PCB）製造。"
+   },
+   {
+    "when": "2025",
+    "what": "動工臻鼎時代大廈，預計2028啟用作為總部。"
+   },
+   {
+    "when": "2026",
+    "what": "與清華大學合作研發冰機節能PCB技術，獲國家新創獎。"
+   }
+  ],
+  "now": [
+   "宣布子公司PACIFIC FAIR INTERNATIONAL獲得資金貸與，提升營運資金。",
+   "與清華大學共同研發冰機節能及PCB綠色製造技術，已在多座廠區導入，平均節省7%電耗。"
+  ],
+  "opportunities": [
+   "ESG技術獲獎提升品牌形象，可吸引更多環保需求客戶。",
+   "Apple持續升級iPhone，對高品質PCB需求穩定，帶動營收成長。",
+   "新總部與誠品生活合作，提升企業形象與人才吸引力。"
+  ],
+  "risks": [
+   "過度依賴單一大客戶Apple，需求波動風險高。",
+   "大型建築與新技術投資成本高，若回收期延長會影響獲利。",
+   "全球半導體供應鏈緊張，原料價格上漲可能壓縮毛利。"
+  ],
+  "watch": [
+   "新總部2028啟用進度與租戶入駐情形。",
+   "清華大學合作的節能PCB技術量產比例。"
+  ],
+  "terms": [
+   {
+    "term": "PCB",
+    "plain": "印刷電路板，用於連接電子元件的基板。",
+    "url": "https://zh.wikipedia.org/zh-tw/PCB",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "ESG",
+    "plain": "環境、社會與公司治理，企業在永續與社會責任方面的表現。",
+    "url": "https://zh.wikipedia.org/zh-tw/ESG",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "智慧工廠",
+    "plain": "運用自動化、數據分析與AI提升生產效率與品質的工廠。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E6%99%BA%E6%85%A7%E5%B7%A5%E5%BB%A0&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：臻鼎時代大廈",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%87%BB%E9%BC%8E%E6%99%82%E4%BB%A3%E5%A4%A7%E5%BB%88"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：臻鼎-KY:代子公司PACIFIC FAIR INTERNATIONAL LIMITED公告通過資金貸與額度案",
+   "url": "https://news.cnyes.com/news/id/6708140"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：臻鼎-KY:代子公司PACIFIC FAIR INTERNATIONAL LIMITED公告通過資金貸與額度案",
+   "url": "https://news.cnyes.com/news/id/6708139"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：臻鼎-KY:代子公司PACIFIC FAIR INTERNATIONAL LIMITED公告通過資金貸與額度案",
+   "url": "https://news.cnyes.com/news/id/6708138"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：〈ESG狂潮〉臻鼎-KY攜手清華大學奪「第23屆國家新創獎」",
+   "url": "https://news.cnyes.com/news/id/6707994"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：臻鼎-KY:代子公司PACIFIC FAIR INTERNATIONAL LIMITED公告通過資金貸與額度註銷",
+   "url": "https://news.cnyes.com/news/id/6708137"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：臻鼎-KY:代子公司MAYCO INDUSTRIAL LIMITED公告通過資金貸與額度案",
+   "url": "https://news.cnyes.com/news/id/6708136"
+  },
+  {
+   "label": "聯合報 2026-03-24：iPhone零組件完整曝光 這三家台廠最受矚目",
+   "url": "https://udn.com/news/story/7251/9400072"
+  },
+  {
+   "label": "臻鼎 官方網站",
+   "url": "https://www.zdtco.com"
+  }
+ ],
+ "dropped_sentences": 2,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 13,
+  "weekly": false,
+  "supply": true
+ },
+ "snapshot": {
+  "close": 270.5,
+  "rev_yoy": 42.1,
+  "rev_month": "2026-11",
+  "gross": 24.65,
+  "pe": 26.7,
+  "yield": 1.26
+ },
+ "generated_at": "2026-12-30T08:37+08:00",
+ "emailed_at": "2026-12-30T09:00+08:00",
+ "line_sent_at": "2026-12-30T09:00+08:00"
+}
