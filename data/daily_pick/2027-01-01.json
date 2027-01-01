@@ -1,0 +1,121 @@
+{
+ "date": "2027-01-01",
+ "code": "6446",
+ "name": "藥華藥",
+ "market": "上市",
+ "industry": "生技醫療業",
+ "story": {
+  "title": "藥華藥為什麼要攻佔血小板過多症市場？",
+  "one_liner": "從2000年起家到新藥全球授權，藥華藥正布局血小板疾病與腫瘤領域。",
+  "industry": "藥華藥屬生技醫療業，主要開發與販售重組蛋白與奈米抗體等新藥。上游是原料藥與生技平台供應商，下游包括各國藥品管理局與醫院。主要客戶為全球醫藥公司與政府機構，競爭者為同業的血液疾病與腫瘤新藥開發商。",
+  "history": [
+   {
+    "when": "2000",
+    "what": "公司於5月成立，專注生技藥研發。"
+   },
+   {
+    "when": "2026-12-21",
+    "what": "取得奈米抗體全球授權，拓展實體腫瘤領域。"
+   },
+   {
+    "when": "2026-12-28",
+    "what": "向馬來西亞藥局申請BESREMi新適應症（ET）。"
+   },
+   {
+    "when": "2026-12-30",
+    "what": "子公司FORUS Therapeutics申請加拿大新藥BESREMi適應症。"
+   }
+  ],
+  "now": [
+   "申請加拿大Health Canada受理BESREMi治療原發性血小板過多症（ET）新適應症。",
+   "向馬來西亞NPRA申請同藥品ET適應症，擴大亞洲市場。",
+   "取得全球奈米抗體授權，進軍實體腫瘤治療領域。"
+  ],
+  "opportunities": [
+   "ET適應症獲批可開啟新市場，提升營收成長。",
+   "奈米抗體技術可衍生多種腫瘤藥物，擴大產品線。",
+   "與北京百奧賽圖合作，提升全球授權收入。"
+  ],
+  "risks": [
+   "新藥審批程序長且不確定，可能延遲上市。",
+   "競爭對手亦在研發相同適應症，市場份額受限。",
+   "研發成本高，若臨床失敗會影響財務表現。"
+  ],
+  "watch": [
+   "奈米抗體相關臨床試驗進度與公告。",
+   "公司月營收與毛利率變化。"
+  ],
+  "terms": [
+   {
+    "term": "新藥",
+    "plain": "指尚未在任何國家獲得上市許可的藥物，需要經過臨床試驗與審批。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%A3%95%E6%96%B0%E8%97%A5",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "奈米抗體",
+    "plain": "尺寸僅有傳統抗體千分之一的單域抗體，具高穩定性與穿透力，常用於腫瘤治療。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E5%A5%88%E7%B1%B3%E6%8A%97%E9%AB%94&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "原發性血小板過多症（ET）",
+    "plain": "一種罕見血液疾病，患者血小板過多，易導致血栓，需長期藥物控制。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=%E5%8E%9F%E7%99%BC%E6%80%A7%E8%A1%80%E5%B0%8F%E6%9D%BF%E9%81%8E%E5%A4%9A%E7%97%87%EF%BC%88ET%EF%BC%89&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "鉅亨網 2026-12-30：藥華藥:代子公司FORUS Therapeutics Inc.公告加拿大衛生部（Health Canada）正式受理新藥BESREMi用於原發性血小板過多症（ET）之新增適應症申請",
+   "url": "https://news.cnyes.com/news/id/6709420"
+  },
+  {
+   "label": "鉅亨網 2026-12-30：藥華藥:本公司接獲國際商會國際仲裁院之第三階段「部分仲裁判斷」",
+   "url": "https://news.cnyes.com/news/id/6708653"
+  },
+  {
+   "label": "鉅亨網 2026-12-28：藥華藥:本公司向馬來西亞國家藥品管理局（NPRA）申請新藥BESREMi（Ropeginterferon alfa-2b）新增適應症，新增適應症為原發性血小板過多症（ET）",
+   "url": "https://news.cnyes.com/news/id/6706825"
+  },
+  {
+   "label": "鉅亨網 2026-12-25：〈熱門股〉台股震盪資金轉往生技股 藥華藥、保瑞本周雙雙漲逾1成",
+   "url": "https://news.cnyes.com/news/id/6704397"
+  },
+  {
+   "label": "鉅亨網 2026-12-21：藥華藥取得奈米抗體全球授權 有助拓展實體腫瘤領域",
+   "url": "https://news.cnyes.com/news/id/6700596"
+  },
+  {
+   "label": "鉅亨網 2026-12-21：藥華藥:本公司與百奧賽圖（北京）醫藥科技股份有限公司簽訂某全人源奈米抗體分子之全球專屬授權合約",
+   "url": "https://news.cnyes.com/news/id/6700659"
+  },
+  {
+   "label": "藥華藥 官方網站",
+   "url": "http://www.PharmaEssentia.com"
+  }
+ ],
+ "dropped_sentences": 2,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 4,
+  "weekly": true,
+  "supply": false
+ },
+ "snapshot": {
+  "close": 1445.0,
+  "rev_yoy": 102.0,
+  "rev_month": "2026-11",
+  "gross": 93.61,
+  "pe": 65.95,
+  "yield": 0.18
+ },
+ "generated_at": "2027-01-01T08:32+08:00",
+ "emailed_at": "2027-01-01T09:00+08:00",
+ "line_sent_at": "2027-01-01T09:00+08:00"
+}
