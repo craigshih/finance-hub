@@ -1,0 +1,136 @@
+{
+ "date": "2027-01-02",
+ "code": "2317",
+ "name": "鴻海",
+ "market": "上市",
+ "industry": "其他電子業",
+ "story": {
+  "title": "鴻海要怎麼從組裝 iPhone 變身 AI 伺服器巨頭？",
+  "one_liner": "從黑白電視旋鈕起家，鴻海如今是全球最大代工與 AI 伺服器供應商。",
+  "industry": "鴻海是全球 3C（電腦、通訊、消費性電子）代工龍頭，主要代工 iPhone、電腦機殼、電源供應器等，同時發展 AI 伺服器機櫃。上游供應商包括 NVIDIA（AI 伺服器機櫃零件），下游客戶以 Apple 為主，競爭對手有廣達、緯創、英業達、和碩。",
+  "history": [
+   {
+    "when": "1974",
+    "what": "郭台銘以 10 萬元創立鴻海塑膠企業，開始製造模具。"
+   },
+   {
+    "when": "1982",
+    "what": "公司更名為鴻海精密工業，進軍電子機械代工。"
+   },
+   {
+    "when": "2001",
+    "what": "營業額超越台積電，成為台灣第一大民營企業。"
+   },
+   {
+    "when": "2026-12-31",
+    "what": "公布 AI 伺服器與 ICT 旺季帶動營收雙位數成長預期。"
+   }
+  ],
+  "now": [
+   "2026-12-31：劉揚偉表示 AI 伺服器機櫃出貨將持續雙位數成長，全年營收有望雙位數增長。",
+   "2026-12-30：投審會核准鴻海在美國 AI 及越南擴產，總投資逾 13 億美元。",
+   "2026-12-31：子公司取得深圳廠房使用權，支援 AI 與 ICT 產能擴張。"
+  ],
+  "opportunities": [
+   "AI 伺服器需求持續強勁，可成為營收新動能。",
+   "越南與美國新投資提升產能，降低單一市場風險。",
+   "結合 5G、半導體與機器人技術，開拓電力交通與數位健康領域。"
+  ],
+  "risks": [
+   "全球半導體供應緊張可能影響 AI 伺服器零件取得。",
+   "地緣政治因素導致美中貿易限制，影響代工訂單。",
+   "高資本支出在短期內可能壓縮獲利率。"
+  ],
+  "watch": [
+   "2027 年第一季營收與毛利率走勢。",
+   "AI 伺服器出貨量與主要客戶訂單進度。",
+   "新投資項目（美國、越南）開工與產能啟用時間。"
+  ],
+  "terms": [
+   {
+    "term": "3C",
+    "plain": "電腦、通訊、消費性電子的統稱，指代相關硬體產品。",
+    "url": "https://zh.wikipedia.org/zh-tw/3C",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "AI 伺服器機櫃",
+    "plain": "用於人工智慧運算的高效能伺服器設備，內含大量 GPU 與高速互連。",
+    "url": "https://zh.wikipedia.org/w/index.php?search=AI%20%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%A9%9F%E6%AB%83&variant=zh-tw",
+    "url_label": "維基百科搜尋"
+   },
+   {
+    "term": "5G",
+    "plain": "第五代行動通訊技術，提供更高速、低延遲的無線連接。",
+    "url": "https://zh.wikipedia.org/zh-tw/5G",
+    "url_label": "維基百科"
+   },
+   {
+    "term": "OEM",
+    "plain": "原始設備製造商，指代代工廠為品牌客戶生產產品的模式。",
+    "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%A3%E5%B7%A5%E7%94%9F%E4%BA%A7",
+    "url_label": "維基百科"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "證交所／櫃買中心公司基本資料（OpenAPI）",
+   "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+  },
+  {
+   "label": "維基百科：鴻海精密",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%B4%BB%E6%B5%B7%E7%B2%BE%E5%AF%86"
+  },
+  {
+   "label": "鉅亨網 2026-12-31：鴻海:代子公司富泰華工業(深圳)有限公司公告取得廠房之使用權資產",
+   "url": "https://news.cnyes.com/news/id/6710596"
+  },
+  {
+   "label": "鉅亨網 2026-12-31：鴻海:公告本公司116年度第1期無擔保普通公司債主要發行條件",
+   "url": "https://news.cnyes.com/news/id/6710595"
+  },
+  {
+   "label": "鉅亨網 2026-12-31：〈2026年封關〉鴻海漲逾3成後回落全年收跌 明年營運續戰新高",
+   "url": "https://news.cnyes.com/news/id/6710387"
+  },
+  {
+   "label": "鉅亨網 2026-12-30：非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
+   "url": "https://news.cnyes.com/news/id/6709370"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：鴻海:代子公司Foxconn Singapore Pte Ltd 公告取得Foxconn EV Energy & Component (Vietnam) Co., Ltd.股權",
+   "url": "https://news.cnyes.com/news/id/6708110"
+  },
+  {
+   "label": "鉅亨網 2026-12-29：外資加碼224億元連四買 聯電及鴻海同獲青睞",
+   "url": "https://news.cnyes.com/news/id/6708058"
+  },
+  {
+   "label": "科技新報 2025-03-19：劉揚偉現身 GTC：兩年內鴻海伺服器營收超越 iPhone",
+   "url": "https://technews.tw/2025/03/19/2025-gtc-honhai/"
+  },
+  {
+   "label": "鴻海 官方網站",
+   "url": "https://www.honhai.com/zh-tw"
+  }
+ ],
+ "dropped_sentences": 1,
+ "why": {
+  "digest_mentions": 0,
+  "news_7d": 6,
+  "weekly": false,
+  "supply": true
+ },
+ "snapshot": {
+  "close": 224.5,
+  "rev_yoy": 49.3,
+  "rev_month": "2026-11",
+  "gross": 6.1,
+  "pe": 13.58,
+  "yield": 3.19
+ },
+ "generated_at": "2027-01-02T08:32+08:00",
+ "emailed_at": "2027-01-02T09:00+08:00",
+ "line_sent_at": "2027-01-02T09:00+08:00"
+}
